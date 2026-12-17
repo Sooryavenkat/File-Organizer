@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>File Organizer</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>File Organizer</h1>
+<label for="dir">Directory</label>
+<div class="row"><input id="dir" spellcheck="false"><button id="browse">Browse…</button></div>
+<p class="hint">Organize flattens every subfolder into the top level, deletes the empty folders, then an agent sorts all files into new subfolders.</p>
+<div class="row"><button id="organize" class="primary">Organize</button><button id="cancel" disabled>Stop</button><span id="phase"></span></div>
+<div id="card" hidden></div>
+<pre id="status"></pre>
+<h2>Agent tool calls</h2><ol id="tools"></ol>
+<h2>Agent message</h2><pre id="answer"></pre>
+<script src="renderer.js"></script></body></html>
