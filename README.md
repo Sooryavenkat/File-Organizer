@@ -1,4 +1,4 @@
-# OpenWorker Flatten Organizer
+# File Organizer
 
 A small Electron desktop app that cleans up a messy folder. It flattens every subfolder into the top level, then an AI agent (built on the [OpenWorker Harness SDK](https://www.npmjs.com/package/@openworkerai/harness-sdk)) sorts all the files into new, sensibly named subfolders. Files that contain API keys are detected, redacted before the model sees them, and moved to `Confidential/` only after you approve.
 
@@ -39,8 +39,8 @@ When the run finishes you get the list of tool calls, the agent's summary and th
 Requirements: Node.js 20.12+ and an API key for OpenAI, Anthropic, or any OpenAI-compatible provider (Gemini, Groq, ...).
 
 ```bash
-git clone https://github.com/Sooryavenkat/openworker-flatten-organizer.git
-cd openworker-flatten-organizer
+git clone https://github.com/Sooryavenkat/File-Organizer.git
+cd File-Organizer
 npm install
 cp .env.example .env     # Windows PowerShell: Copy-Item .env.example .env
 ```
